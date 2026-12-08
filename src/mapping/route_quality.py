@@ -401,7 +401,7 @@ def main():
     centre   = ((min(all_lats)+max(all_lats))/2, (min(all_lons)+max(all_lons))/2)
 
     print(f'\nRendering map...')
-    m = folium.Map(location=centre, zoom_start=14, tiles='CartoDB positron',
+    m = folium.Map(location=centre, zoom_start=14, tiles='OpenStreetMap',
                    control_scale=True)
     m.fit_bounds([[min(all_lats), min(all_lons)], [max(all_lats), max(all_lons)]])
 

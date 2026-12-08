@@ -10,7 +10,7 @@ Features
 - Hover tooltip: street name, quality, observation count, score
 - Colour-coded legend
 - Observation count layer (line weight scales with obs_count)
-- Clean CartoDB Positron base map
+- OpenStreetMap base map (CARTO now needs an API key)
 
 Usage
 -----
@@ -236,8 +236,8 @@ def parse_args():
     parser.add_argument('--min-obs', type=int, default=1,
                         help='Hide edges with fewer observations than this')
     parser.add_argument('--tile', type=str,
-                        default='CartoDB positron',
-                        help='Folium tile layer name (default: CartoDB positron)')
+                        default='OpenStreetMap',
+                        help='Folium tile layer name (default: OpenStreetMap)')
     return parser.parse_args()
 
 

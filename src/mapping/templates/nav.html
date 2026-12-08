@@ -271,8 +271,8 @@ const LOOKAHEAD_M   = 600;
 
 // ── Map ───────────────────────────────────────────────────────────────────────
 const map = L.map('map', { zoomControl: true }).setView(CENTRE, 14);
-L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-  attribution: '© CartoDB © OpenStreetMap', maxZoom: 19
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  attribution: '© OpenStreetMap contributors', maxZoom: 19
 }).addTo(map);
 
 // ── State ─────────────────────────────────────────────────────────────────────
